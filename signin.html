@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pucci - Sign In</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        /* =========================================
+           1. BASE STYLES & RESET
+        ========================================= */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Jost', sans-serif;
+            color: #1a1a1a;
+            background-color: #fff;
+            /* Flexbox to center the main content vertically and horizontally */
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* =========================================
+           2. SIMPLE HEADER (Just the Logo)
+        ========================================= */
+        header {
+            text-align: center;
+            padding: 30px;
+            border-bottom: 1px solid #eee; /* Light gray line under header */
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            letter-spacing: 4px;
+        }
+
+        /* =========================================
+           3. MAIN SIGN-IN CONTAINER
+        ========================================= */
+        main {
+            flex: 1; /* Pushes the footer to the bottom */
+            display: flex;
+            justify-content: center; /* Centers the box horizontally */
+            align-items: center;     /* Centers the box vertically */
+            padding: 40px 20px;
+        }
+
+        .login-box {
+            width: 100%;
+            max-width: 450px; /* Prevents the box from getting too wide on large screens */
+            text-align: center;
+        }
+
+        .login-box h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            font-weight: 400;
+            margin-bottom: 30px;
+        }
+
+        /* =========================================
+           4. FORM STYLING
+        ========================================= */
+        .form-group {
+            margin-bottom: 25px;
+            text-align: left; /* Aligns the labels to the left */
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 10px 0;
+            font-family: 'Jost', sans-serif;
+            font-size: 16px;
+            border: none;
+            border-bottom: 1px solid #ccc; /* Only a bottom border for that luxury look */
+            outline: none; /* Removes the default blue glow when clicked */
+            transition: border-color 0.3s;
+        }
+
+        /* Changes the bottom border to black when the user is typing */
+        .form-group input:focus {
+            border-bottom: 1px solid #1a1a1a;
+        }
+
+        /* =========================================
+           5. BUTTONS
+        ========================================= */
+        .btn-primary {
+            width: 100%;
+            padding: 15px;
+            background-color: #1a1a1a;
+            color: #fff;
+            border: 1px solid #1a1a1a;
+            font-family: 'Jost', sans-serif;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .btn-primary:hover {
+            background-color: #fff;
+            color: #1a1a1a;
+        }
+
+        .divider {
+            margin: 25px 0;
+            font-size: 12px;
+            color: #999;
+            text-transform: uppercase;
+        }
+
+        .btn-secondary {
+            width: 100%;
+            padding: 15px;
+            background-color: transparent;
+            color: #1a1a1a;
+            border: 1px solid #ccc;
+            font-family: 'Jost', sans-serif;
+            font-size: 14px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-secondary:hover {
+            border-color: #1a1a1a;
+        }
+
+        /* =========================================
+           6. FOOTER
+        ========================================= */
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">PUCCI</a>
+    </header>
+
+    <main>
+        <div class="login-box">
+            <h1>Sign In</h1>
+            
+            <form action="#" method="POST">
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required placeholder="Enter your password">
+                </div>
+
+                <button type="submit" class="btn-primary">Sign In</button>
+            </form>
+
+            <div class="divider">Or</div>
+
+            <button type="button" class="btn-secondary">Continue with Google</button>
+            
+            <p style="margin-top: 30px; font-size: 14px;">
+                Don't have an account? <a href="#" style="text-decoration: underline;">Create one</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; Made by Smith</p>
+    </footer>
+
+</body>
+</html>

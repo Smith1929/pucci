@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pucci</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Jost', sans-serif; 
+            color: #1a1a1a;
+            background-color: #fff;
+        }
+
+        a {
+            text-decoration: none; 
+            color: inherit;
+        }
+
+        /* header */
+        header {
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            padding: 20px 40px;
+            background-color: #1a1a1a; 
+            color: white; 
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px; 
+            list-style: none; 
+            font-size: 14px;
+            text-transform: uppercase; 
+        }
+
+        .nav-links a:hover {
+            color: #cccccc; 
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif; 
+            font-size: 32px;
+            letter-spacing: 3px;
+        }
+
+        /* bg photo */
+        .hero {
+            height: 80vh; 
+            background-image: url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=2000&auto=format&fit=crop');
+            background-size: cover; 
+            background-position: center; 
+            display: flex;
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero-btn {
+            padding: 15px 30px;
+            border: 2px solid white;
+            color: white;
+            text-transform: uppercase;
+            font-size: 14px;
+            transition: 0.3s; 
+        }
+
+        .hero-btn:hover {
+            background-color: white;
+            color: black;
+        }
+
+        /* shop */
+        .collection {
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .collection h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+
+        .product-grid {
+            display: flex; 
+            gap: 30px; 
+            max-width: 1200px;
+            margin: 0 auto; 
+        }
+
+        .product-card {
+            flex: 1; 
+        }
+
+        .product-card img {
+            width: 100%; 
+            height: 500px;
+            object-fit: cover; 
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        /*footer */
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 40px;
+            font-size: 14px;
+        }
+
+        /* for phones */
+        @media (max-width: 768px) {
+           
+            header {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px;
+            }
+            
+            
+            .product-grid {
+                flex-direction: column;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <ul class="nav-links">
+            <li><a href="#gifts">Gifts</a></li>
+            <li><a href="#new">What's New</a></li>
+        </ul>
+        
+        <div class="logo">PUCCI</div>
+        
+        <ul class="nav-links">
+            <li><a href="#">Search</a></li>
+            <li><a href="signin.html">Sign In</a></li>
+        </ul>
+    </header>
+
+    <section class="hero">
+        <h1>Pucci</h1>
+        <a href="#new" class="hero-btn">Discover the Campaign</a>
+    </section>
+
+    <section id="new" class="collection">
+        <h2>Explore the Collection</h2>
+        
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="bag1.jpg" alt="Handbag">
+                <h3>Women's Handbags</h3>
+                <a href="#">Shop Now</a>
+            </div>
+            
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=800&auto=format&fit=crop" alt="Fashion">
+                <h3>Women's Ready-to-Wear</h3>
+                <a href="#">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; Made by Smith</p>
+    </footer>
+
+</body>
+</html>
